@@ -1,0 +1,12 @@
+{
+  "patient": {
+    "googlePlay": "",
+    "appStore": "",
+    "direct": ""
+  },
+  "doctor": {
+    "googlePlay": "",
+    "appStore": "",
+    "direct": ""
+  }
+}

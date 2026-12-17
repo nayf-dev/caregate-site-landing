@@ -1,0 +1,16 @@
+# Care Gate — إعدادات اختيارية لخوادم Apache (يمكن تجاهلها على خوادم أخرى)
+ErrorDocument 404 /404.html
+AddType font/woff2 .woff2
+AddType image/webp .webp
+AddType application/manifest+json .webmanifest
+AddType application/json .stors
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  <FilesMatch "\.(woff2|webp|jpg|png|mp4)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.(html|js|css|stors)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
