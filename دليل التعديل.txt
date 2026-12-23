@@ -19,7 +19,13 @@ Care Gate — دليل تعديل صفحة الهبوط
    - النصوص العربية: content.ar ، والإنجليزية: content.en
    عدّل ما بين علامتي التنصيص فقط، ولا تحذف الفواصل أو الأقواس.
 
-3) بعد أي تعديل: حدّث الصفحة في المتصفح (Ctrl+F5) للتأكد.
+3) المساعد العائم ← assets/js/assistant-data.js
+   - إظهاره أو إخفاؤه: enabled (true أو false)
+   - الأسئلة الجاهزة وإجاباتها: ar للعربية، و en للإنجليزية.
+   - الأرقام لا تُكتب فيه: {emergency} و{complaints} و{psea} و{support} تأخذ الرقم من data.js.
+   - التنسيق: assets/css/assistant.css ، والبرمجة: assets/js/assistant.js
+
+4) بعد أي تعديل: حدّث الصفحة في المتصفح (Ctrl+F5) للتأكد.
 
 بنية المجلد:
    index.html (العربية) · en/index.html (الإنجليزية) · 404.html

@@ -92,7 +92,7 @@
     var h = C.hero;
     return '<section class="hero" aria-labelledby="hero-t">' +
       '<div class="hero-media" aria-hidden="true">' +
-      '<video class="hero-bg" muted loop playsinline preload="metadata" poster="' + url("assets/img/hero/poster.jpg") + '">' +
+      '<video class="hero-bg" autoplay muted loop playsinline preload="auto" poster="' + url("assets/img/hero/poster.jpg") + '">' +
       '<source src="' + url("assets/video/hero-hands.mp4") + '" type="video/mp4" media="(min-width: 701px)">' +
       '<source src="' + url("assets/video/hero-hands-m.mp4") + '" type="video/mp4"></video>' +
       '<div class="hero-tint"></div></div>' +
@@ -356,6 +356,7 @@
   function start() {
     playing = true; preload();
     if (video) {
+      video.muted = true; // autoplay is only allowed while muted
       var pr = video.play();
       if (pr && pr.catch) pr.catch(function () { useClock = true; clock0 = performance.now(); });
     } else { useClock = true; clock0 = performance.now(); }

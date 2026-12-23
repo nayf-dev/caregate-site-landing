@@ -24,7 +24,8 @@ window.CG_DATA = {
   contacts: {
     emergency:  "+963 992 842 318",
     complaints: "+963 998 133 450",
-    psea:       "+963 998 310 709"
+    psea:       "+963 998 310 709",
+    support:    "+963 954 406 777"   // فريق الدعم: يظهر في المساعد عندما لا يملك إجابة
   },
 
   /* حسابات التواصل الاجتماعي */
@@ -162,6 +163,7 @@ window.CG_DATA = {
         title: "أسئلة تهمّك",
         items: [
           { q: "ما هي Care Gate؟", a: "منصة للرعاية الصحية والدعم النفسي والاجتماعي عن بُعد، تصلك بمختصين في الصحة الإنجابية والدعم النفسي وإدارة الحالة من خلال تطبيق على هاتفك." },
+          { q: "لمن صُمّمت المنصة؟", a: "للنساء في الفئة العمرية الإنجابية في أرياف حلب وحمص وحماة واللاذقية وطرطوس، وخصوصاً في المناطق التي يصعب فيها الوصول إلى الخدمات الطبية. ويمكن أيضاً الاستفادة من أي موقع من خلال أطباء عن بُعد." },
           { q: "كيف أنشئ حسابي؟", a: "حمّل التطبيق واختر «إنشاء حساب»، ثم أكمل الخطوات: بياناتك الأساسية، ورقم هاتفك الذي يصله رمز تحقق من 6 أرقام، وكلمة مرور، ثم تفضيلاتك. الخطوات الاختيارية يمكن تخطيها وإكمالها لاحقاً من «أكمل ملفك الشخصي»." },
           { q: "ما الفرق بين الاستشارة العاجلة وحجز الموعد؟", a: "الاستشارة العاجلة متاحة على مدار اليوم، وتصلك بالمعالج المتاح التالي خلال دقائق عادةً، عبر الفيديو أو الصوت أو المحادثة. أما حجز الموعد فتختار فيه المحافظة أو «أي موقع»، ثم العيادة والطبيب والوقت، ويؤكد الطبيب الموعد أو يعيد جدولته، وتتابع ذلك من «مواعيدي»." },
           { q: "هل يمكنني اختيار طبيبة؟", a: "نعم. اختر «طبيبة» في تفضيل مقدّم الرعاية، أو استخدم عامل التصفية «أنثى» عند البحث عن طبيب. وإن لم يكن لديك تفضيل، اختر «لا تفضيل»." },
@@ -204,7 +206,7 @@ window.CG_DATA = {
         tagline: "مساحة آمنة لصحتك",
         privacy: "سياسة الخصوصية",
         partnersTitle: "الشركاء",
-        attribution: "تُنفَّذ منصة Care Gate بالشراكة بين شركة جوليا للاستشارات ومؤسسة سورية اليمامة، بتمويل من صندوق المرأة للسلام والعمل الإنساني، وبدعم تقني من صندوق الأمم المتحدة للسكان.",
+        attribution: "تُنفَّذ منصة Care Gate بالشراكة بين شركة جوليا للاستشارات ومؤسسة سورية اليمامة، بتمويل من صندوق المرأة للسلام والعمل الإنساني، وبدعم من صندوق الأمم المتحدة للسكان.",
         rights: "جميع الحقوق محفوظة."
       }
     },
@@ -314,6 +316,7 @@ window.CG_DATA = {
         title: "Questions that matter to you",
         items: [
           { q: "What is Care Gate?", a: "A remote platform for healthcare and psychosocial support that connects you with reproductive health, psychological support and case management specialists through an app on your phone." },
+          { q: "Who is the platform for?", a: "Women of reproductive age in the countryside of Aleppo, Homs, Hama, Latakia and Tartus, especially where medical services are hard to reach. You can also use it from any location through remote doctors." },
           { q: "How do I create my account?", a: "Download the app and choose “Create account”, then complete the steps: your basic details, your phone number (you will receive a 6-digit verification code), a password, then your preferences. Optional steps can be skipped and completed later from “Complete your profile”." },
           { q: "What is the difference between an urgent consultation and booking an appointment?", a: "Urgent consultations are available around the clock and connect you with the next available provider, usually within minutes, by video, voice or chat. When booking, you choose a governorate or “Any location”, then the clinic, doctor and time; the doctor confirms or reschedules, and you follow it in “My appointments”." },
           { q: "Can I choose a female doctor?", a: "Yes. Choose “Female doctor” in your care provider preference, or use the “Female” filter when searching for a doctor. If you have no preference, choose “No preference”." },
@@ -356,7 +359,7 @@ window.CG_DATA = {
         tagline: "A safe space for your health",
         privacy: "Privacy policy",
         partnersTitle: "Partners",
-        attribution: "Care Gate is implemented in partnership between Julia for Consulting and Syria Alyamamah Foundation, funded by the Women’s Peace and Humanitarian Fund (WPHF), with technical support from the United Nations Population Fund (UNFPA).",
+        attribution: "Care Gate is implemented in partnership between Julia for Consulting and Syria Alyamamah Foundation, funded by the Women’s Peace and Humanitarian Fund (WPHF), with support from the United Nations Population Fund (UNFPA).",
         rights: "All rights reserved."
       }
     }
